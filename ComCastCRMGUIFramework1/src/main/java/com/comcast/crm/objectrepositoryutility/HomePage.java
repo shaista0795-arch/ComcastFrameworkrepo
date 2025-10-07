@@ -21,6 +21,8 @@ private WebElement contactlink;
 @FindBy(linkText="Campaigns")
 private WebElement campaignlink;
 
+@FindBy(linkText="Products")
+private WebElement productlink;
 @FindBy(linkText="More")
 private WebElement morelink;
 
